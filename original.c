@@ -1,21 +1,21 @@
 #include <stdio.h>
 int main(void)
 {
-    int limit;
-    long sum=0;
-    scanf("%d",&limit);
-    if(limit<0)
+    int a;
+    long s=0;
+    scanf("%d",&a);
+    if(a<0)
     {
         printf("NG");
         return 0;
     }
-    for(int current=1;;current++)
+    for(int i=1;;i++)
     {
-        if(current>limit)break;
-        if(current%3==0||current%5==0)
+        if(i>a)break;
+        if(i%3==0||i%5==0)
         continue;
-        sum+=current;
-    printf("%ld",sum);
+        s+=i;
+    printf("%ld",s);
     return 0;
 }
 }
