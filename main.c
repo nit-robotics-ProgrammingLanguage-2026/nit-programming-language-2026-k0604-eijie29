@@ -1,21 +1,24 @@
 #include <stdio.h>
 int main(void)
 {
-    int ai;
-    long si=0;
-    scanf("%d",&ai);
-    if(ai<0)
+    int limit;
+    /* 1からlimitまでのうち、3の倍数でも5の倍数でもない数の合計を保持する */
+    long sum=0;
+    scanf("%d",&limit);
+    /* 負の数が入力された場合はNGを表示して終了する */
+    if(limit<0)
     {
         printf("NG");
         return 0;
     }
-    for(int ia=1;;ia++)
+    /* 1からlimitまで順に調べ、3の倍数と5の倍数を除外して数え上げる（加算する） */
+    for(int current=1;;current++)
     {
-        if(ia>ai)break;
-        if(ia%3==0||ia%5==0)
+        if(current>limit)break;
+        if(current%3==0||current%5==0)
         continue;
-        si+=ia;
-    printf("%ld",si);
+        sum+=current;
+    printf("%ld",sum);
     return 0;
 }
 }
