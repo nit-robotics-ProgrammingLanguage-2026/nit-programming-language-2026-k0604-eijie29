@@ -1,2 +1,21 @@
 #include <stdio.h>
-int main(void){int a;long s=0;scanf("%d",&a);if(a<0){printf("NG");return 0;}for(int i=1;;i++){if(i>a)break;if(i%3==0||i%5==0)continue;s+=i;}printf("%ld",s);return 0;}
+int main(void)
+{
+    int ai;
+    long si=0;
+    scanf("%d",&ai);
+    if(ai<0)
+    {
+        printf("NG");
+        return 0;
+    }
+    for(int ia=1;;ia++)
+    {
+        if(ia>ai)break;
+        if(ia%3==0||ia%5==0)
+        continue;
+        si+=ia;
+    printf("%ld",si);
+    return 0;
+}
+}
