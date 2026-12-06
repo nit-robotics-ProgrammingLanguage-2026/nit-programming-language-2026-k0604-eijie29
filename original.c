@@ -18,4 +18,3 @@ int main(void)
     printf("%ld",s);
     return 0;
 }
-}

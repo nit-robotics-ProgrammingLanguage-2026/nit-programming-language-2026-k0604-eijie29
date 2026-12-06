@@ -18,7 +18,7 @@ int main(void)
         if(current%3==0||current%5==0)
         continue;
         sum+=current;
+    }
     printf("%ld",sum);
     return 0;
-}
 }
